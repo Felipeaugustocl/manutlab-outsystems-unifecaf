@@ -86,7 +86,7 @@ O projeto foi organizado logicamente seguindo os princípios da **Arquitetura Ca
 
 - **Link da aplicação publicada (OutSystems ODC):** https://personal-x34vut0r-dev.outsystems.app/ManutLab/
 - **Documentação Teórica completa:** [`docs/parte-teorica.pdf`](docs/parte-teorica.pdf) (e fonte em [`docs/parte-teorica.md`](docs/parte-teorica.md))
-- **Vídeo Pitch (até 4 min):** *Link do Google Drive será adicionado após a renderização e upload final.*
+- **Vídeo Pitch (3m06s, acesso público por link no Google Drive):** https://drive.google.com/file/d/19VcsN3ucDFFVjFHwQoiHJxJPjYpZ9QXA/view?usp=drivesdk
 
 ### Passo a passo para testar no navegador
 1. Acesse https://personal-x34vut0r-dev.outsystems.app/ManutLab/.
