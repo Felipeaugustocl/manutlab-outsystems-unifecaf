@@ -1,0 +1,8 @@
+.DS_Store
+*.tmp
+*.mov
+*.wav
+video/clips/
+video/audio/
+video/frames/
+video/pitch-final.mp4
